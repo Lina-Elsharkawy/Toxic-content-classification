@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter files are prohibited for this task
+*.ipynb
+.ipynb_checkpoints/
+
+# Training data and generated database
+data/*.csv
+data/*.zip
+
+# Trained models and checkpoints
+models/*
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# Hugging Face and ML caches
+.cache/
+huggingface/
+wandb/
+runs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
