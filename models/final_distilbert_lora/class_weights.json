@@ -1,0 +1,44 @@
+{
+  "enabled": true,
+  "formula": "negative_count / positive_count",
+  "minimum_weight": 1.0,
+  "maximum_weight_cap": 20.0,
+  "labels": {
+    "toxic": {
+      "positive_count": 13729,
+      "negative_count": 129652,
+      "raw_pos_weight": 9.443659407094472,
+      "applied_pos_weight": 9.443659407094472
+    },
+    "severe_toxic": {
+      "positive_count": 1433,
+      "negative_count": 141948,
+      "raw_pos_weight": 99.05652477320307,
+      "applied_pos_weight": 20.0
+    },
+    "obscene": {
+      "positive_count": 7584,
+      "negative_count": 135797,
+      "raw_pos_weight": 17.90572257383966,
+      "applied_pos_weight": 17.90572257383966
+    },
+    "threat": {
+      "positive_count": 428,
+      "negative_count": 142953,
+      "raw_pos_weight": 334.00233644859816,
+      "applied_pos_weight": 20.0
+    },
+    "insult": {
+      "positive_count": 7072,
+      "negative_count": 136309,
+      "raw_pos_weight": 19.274462669683256,
+      "applied_pos_weight": 19.274462669683256
+    },
+    "identity_hate": {
+      "positive_count": 1260,
+      "negative_count": 142121,
+      "raw_pos_weight": 112.79444444444445,
+      "applied_pos_weight": 20.0
+    }
+  }
+}

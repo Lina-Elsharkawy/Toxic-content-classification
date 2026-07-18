@@ -1,0 +1,16 @@
+# Core application
+torch>=2.2
+transformers>=4.52,<5.0
+peft==0.19.1
+accelerate>=1.2
+safetensors>=0.4
+streamlit>=1.37
+pandas>=2.2
+numpy>=1.26
+Pillow>=10.0
+
+# Training and evaluation
+scikit-learn>=1.4
+datasets>=3.0
+iterative-stratification>=0.1.9
+pytest>=8.0

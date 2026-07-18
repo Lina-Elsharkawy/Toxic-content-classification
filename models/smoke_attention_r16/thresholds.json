@@ -1,0 +1,8 @@
+{
+  "toxic": 0.93,
+  "severe_toxic": 0.71,
+  "obscene": 0.9,
+  "threat": 0.39,
+  "insult": 0.91,
+  "identity_hate": 0.62
+}

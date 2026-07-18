@@ -1,0 +1,132 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "labels": [
+    "toxic",
+    "severe_toxic",
+    "obscene",
+    "threat",
+    "insult",
+    "identity_hate"
+  ],
+  "id2label": {
+    "0": "toxic",
+    "1": "severe_toxic",
+    "2": "obscene",
+    "3": "threat",
+    "4": "insult",
+    "5": "identity_hate"
+  },
+  "label2id": {
+    "toxic": 0,
+    "severe_toxic": 1,
+    "obscene": 2,
+    "threat": 3,
+    "insult": 4,
+    "identity_hate": 5
+  },
+  "seed": 42,
+  "train_rows": 143381,
+  "validation_rows": 15932,
+  "official_test_rows": 63978,
+  "max_length": 256,
+  "epochs": 3.0,
+  "train_batch_size": 32,
+  "eval_batch_size": 64,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.1,
+  "lora_targets": [
+    "q_lin",
+    "v_lin"
+  ],
+  "use_rslora": false,
+  "evaluate_official_test": true,
+  "class_weighting": {
+    "enabled": true,
+    "formula": "negative_count / positive_count",
+    "minimum_weight": 1.0,
+    "maximum_weight_cap": 20.0,
+    "labels": {
+      "toxic": {
+        "positive_count": 13729,
+        "negative_count": 129652,
+        "raw_pos_weight": 9.443659407094472,
+        "applied_pos_weight": 9.443659407094472
+      },
+      "severe_toxic": {
+        "positive_count": 1433,
+        "negative_count": 141948,
+        "raw_pos_weight": 99.05652477320307,
+        "applied_pos_weight": 20.0
+      },
+      "obscene": {
+        "positive_count": 7584,
+        "negative_count": 135797,
+        "raw_pos_weight": 17.90572257383966,
+        "applied_pos_weight": 17.90572257383966
+      },
+      "threat": {
+        "positive_count": 428,
+        "negative_count": 142953,
+        "raw_pos_weight": 334.00233644859816,
+        "applied_pos_weight": 20.0
+      },
+      "insult": {
+        "positive_count": 7072,
+        "negative_count": 136309,
+        "raw_pos_weight": 19.274462669683256,
+        "applied_pos_weight": 19.274462669683256
+      },
+      "identity_hate": {
+        "positive_count": 1260,
+        "negative_count": 142121,
+        "raw_pos_weight": 112.79444444444445,
+        "applied_pos_weight": 20.0
+      }
+    }
+  },
+  "data_cleaning": {
+    "original_rows": 159571,
+    "empty_rows_removed": 0,
+    "duplicate_rows_collapsed": 258,
+    "duplicate_groups_with_label_conflicts": 41,
+    "final_rows": 159313,
+    "deduplication_key": "lowercase + stripped/collapsed whitespace",
+    "duplicate_label_policy": "Preserve the first original text and use the maximum value per toxicity label within each normalized duplicate group."
+  },
+  "truncation_analysis": {
+    "training": {
+      "rows": 143381,
+      "max_length_setting": 256,
+      "rows_exceeding_max_length": 9934,
+      "percent_exceeding_max_length": 6.928393580739428,
+      "median_tokens": 52.0,
+      "p95_tokens": 310.0,
+      "maximum_tokens": 4950
+    },
+    "validation": {
+      "rows": 15932,
+      "max_length_setting": 256,
+      "rows_exceeding_max_length": 1112,
+      "percent_exceeding_max_length": 6.979663570173236,
+      "median_tokens": 52.0,
+      "p95_tokens": 314.4499999999989,
+      "maximum_tokens": 2502
+    },
+    "official_test": {
+      "rows": 63978,
+      "max_length_setting": 256,
+      "rows_exceeding_max_length": 4428,
+      "percent_exceeding_max_length": 6.921129138141236,
+      "median_tokens": 51.0,
+      "p95_tokens": 315.0,
+      "maximum_tokens": 4952
+    }
+  },
+  "quick_run": false,
+  "train_csv": "D:\\cellula\\week1\\Cellula_1week_Lina_Sameh_Mohamed_Elsharkawy\\train.csv",
+  "test_csv": "D:\\cellula\\week1\\Cellula_1week_Lina_Sameh_Mohamed_Elsharkawy\\test.csv",
+  "test_labels_csv": "D:\\cellula\\week1\\Cellula_1week_Lina_Sameh_Mohamed_Elsharkawy\\test_labels.csv"
+}
